@@ -1,20 +1,20 @@
 {
-  "name": "pytorch_seed",
-  "package": "pytorch-seed",
-  "version": "1.0.0",
-  "title": "مكتبة pytorch_seed — مكتبة pytorch_seed للغة APL للغة APL",
-  "description": "مكتبة pytorch_seed للغة APL. كلمات عربية للغة APL تلف حزمة pytorch_seed.",
-  "entry": "pytorch_seed_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytorch-seed"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytorch_seed"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytorch_seed"
+ "name": "pytorch_seed",
+ "package": "pytorch-seed",
+ "version": "1.0.0",
+ "title": "مكتبة pytorch_seed للغة APL",
+ "description": "مكتبة pytorch_seed للغة APL. كلمات عربية للغة APL تلف حزمة pytorch_seed.",
+ "entry": "pytorch_seed_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytorch-seed"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytorch_seed"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytorch_seed"
 }
